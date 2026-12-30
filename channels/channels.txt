@@ -1,0 +1,139 @@
+# Inventario de canales
+# Repositorio: ottlat/mov.ar
+# Fuente: epg.xml publicado en la rama gh-pages
+# Total de canales: 134
+# tvg-id | tvg-name
+movistar.ar.movistareventos | MOVISTAR EVENTOS
+movistar.ar.americatv | AMERICA TV
+movistar.ar.americatvinterior | AMERICA TV INTERIOR
+movistar.ar.tvpublica | TV PUBLICA
+movistar.ar.canal9interior | CANAL 9 INTERIOR
+movistar.ar.canal9 | CANAL 9
+movistar.ar.telefe | TELEFE
+movistar.ar.telefeinterior | TELEFE INTERIOR
+movistar.ar.eltrece | EL TRECE
+movistar.ar.eltreceinterior | EL TRECE INTERIOR
+movistar.ar.nettv | NET TV
+movistar.ar.canal8mardelplata | Canal 8 Mar del Plata
+movistar.ar.canal10mardelplata | Canal 10 Mar del Plata
+movistar.ar.canalsietebahiablanca | CANAL SIETE BAHIA BLANCA
+movistar.ar.telefebahiablanca | TELEFE BAHIA BLANCA
+movistar.ar.elseistv | El Seis TV
+movistar.ar.telefeneuquen | TELEFE NEUQUEN
+movistar.ar.canal10rionegro | CANAL 10 RIO NEGRO
+movistar.ar.televida | TELEVIDA
+movistar.ar.tn | TN
+movistar.ar.lanacion | LA NACION+
+movistar.ar.c5n | C5N
+movistar.ar.canal26 | Canal 26
+movistar.ar.cronicatv | CRONICA TV
+movistar.ar.a24 | A24
+movistar.ar.argentina12 | Argentina 12
+movistar.ar.canaldelaciudad | Canal de la Ciudad
+movistar.ar.kzo | KZO
+movistar.ar.mixtv | MIX TV
+movistar.ar.espn | ESPN
+movistar.ar.espn2 | ESPN 2
+movistar.ar.espn3 | ESPN 3
+movistar.ar.espn4 | ESPN 4
+movistar.ar.foxsportsargentina | FOX SPORTS ARGENTINA
+movistar.ar.foxsports2 | FOX SPORTS 2
+movistar.ar.foxsports3 | FOX SPORTS 3
+movistar.ar.tycsports | TYC SPORTS
+movistar.ar.tycsports2 | TyC Sports 2
+movistar.ar.dsports | DSPORTS
+movistar.ar.dsports2 | DSPORTS 2
+movistar.ar.elgarage | EL GARAGE
+movistar.ar.dxtv | DXTV
+movistar.ar.discoveryturbo | DISCOVERY TURBO
+movistar.ar.pxsports | PX Sports
+movistar.ar.tntsports | TNT SPORTS
+movistar.ar.espnpremium | ESPN PREMIUM
+movistar.ar.cinemax | CINEMAX
+movistar.ar.cinecanal | CINECANAL
+movistar.ar.starchannelhd | STAR CHANNEL HD
+movistar.ar.tnt | TNT
+movistar.ar.cineartv | CINEARTV
+movistar.ar.space | SPACE
+movistar.ar.tcm | TCM
+movistar.ar.usa | USA
+movistar.ar.europaeuropa | EUROPA EUROPA
+movistar.ar.dhe | DHE
+movistar.ar.volver | VOLVER
+movistar.ar.studiouniversal | STUDIO UNIVERSAL
+movistar.ar.disney | DISNEY+
+movistar.ar.primevideo | PRIME VIDEO
+movistar.ar.netflix | NETFLIX
+movistar.ar.youtube | YOUTUBE
+movistar.ar.warnerchannel | WARNER CHANNEL
+movistar.ar.adultswim | Adult Swim
+movistar.ar.sony | SONY
+movistar.ar.universalchannel | UNIVERSAL CHANNEL
+movistar.ar.fx | FX
+movistar.ar.amc | AMC
+movistar.ar.tntseries | TNT SERIES
+movistar.ar.axn | AXN
+movistar.ar.atresseries | ATRES SERIES
+movistar.ar.antena3 | ANTENA3
+movistar.ar.tntnovelas | TNT NOVELAS
+movistar.ar.comedycentral | COMEDY CENTRAL
+movistar.ar.idinvestigationdiscovery | ID - INVESTIGATION DISCOVERY
+movistar.ar.amcseries | AMC Series
+movistar.ar.telemundo | TELEMUNDO
+movistar.ar.ae | A&E
+movistar.ar.hbo | HBO
+movistar.ar.hbo2 | HBO 2
+movistar.ar.hbofamily | HBO FAMILY
+movistar.ar.hboplus | HBO PLUS
+movistar.ar.hbosignature | HBO SIGNATURE
+movistar.ar.hbomundi | HBO MUNDI
+movistar.ar.hboxtreme | HBO XTREME
+movistar.ar.hbopop | HBO POP
+movistar.ar.disneychannel | DISNEY CHANNEL
+movistar.ar.disneyjunior | DISNEY JUNIOR
+movistar.ar.discoverykids | DISCOVERY KIDS
+movistar.ar.plimplim | Plim Plim
+movistar.ar.babytv | BABY TV
+movistar.ar.cartoonito | CARTOONITO
+movistar.ar.cartoonnetwork | CARTOON NETWORK
+movistar.ar.nickelodeon | NICKELODEON
+movistar.ar.nickjr | NICK JR
+movistar.ar.pakapaka | PAKA PAKA
+movistar.ar.tooncast | TOONCAST
+movistar.ar.clan | CLAN
+movistar.ar.discoverychannel | DISCOVERY CHANNEL
+movistar.ar.discoveryhomegarden | DISCOVERY HOME & GARDEN
+movistar.ar.discoveryscience | DISCOVERY SCIENCE
+movistar.ar.discoverytheater | DISCOVERY THEATER
+movistar.ar.discoveryworld | DISCOVERY WORLD
+movistar.ar.natgeo | NAT GEO
+movistar.ar.animalplanet | ANIMAL PLANET
+movistar.ar.encuentro | ENCUENTRO
+movistar.ar.historychannel | HISTORY CHANNEL
+movistar.ar.history2 | HISTORY 2
+movistar.ar.filmarts | FILM & ARTS
+movistar.ar.homehealth | HOME & HEALTH
+movistar.ar.tlc | TLC
+movistar.ar.elgourmet | EL GOURMET
+movistar.ar.lifetime | LIFETIME
+movistar.ar.foodnetwork | FOOD NETWORK
+movistar.ar.holatv | HOLA TV
+movistar.ar.canala | CANAL A
+movistar.ar.eentertainment | E! ENTERTAINMENT
+movistar.ar.magazine | MAGAZINE
+movistar.ar.daystar | Daystar
+movistar.ar.canalrural | Canal Rural
+movistar.ar.mtv | MTV
+movistar.ar.htv | HTV
+movistar.ar.canaldelamusica | CANAL DE LA MUSICA
+movistar.ar.quiero | QUIERO
+movistar.ar.cnnespanol | CNN ESPAÑOL
+movistar.ar.cnninternacional | CNN INTERNACIONAL
+movistar.ar.bbcworldnews | BBC WORLD NEWS
+movistar.ar.tve | TVE
+movistar.ar.rai | RAI
+movistar.ar.f24 | F24
+movistar.ar.playboy | PLAYBOY
+movistar.ar.sextreme | SEXTREME
+movistar.ar.venus | VENUS
+movistar.ar.canaldetest | Canal de Test
