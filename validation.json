@@ -1,0 +1,20 @@
+{
+  "generatedAt": "2027-01-02T06:23:09.969Z",
+  "window": {
+    "start": "2027-01-02T04:22:57.000Z",
+    "end": "2027-01-05T06:22:57.000Z"
+  },
+  "countries": [
+    {
+      "code": "ar",
+      "name": "Argentina",
+      "channels": 134,
+      "programmes": 12520,
+      "status": "actualizado"
+    }
+  ],
+  "totalChannels": 134,
+  "totalProgrammes": 12520,
+  "duplicatesRemoved": 0,
+  "overlappingProgrammes": 0
+}
